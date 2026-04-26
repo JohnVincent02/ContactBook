@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family: "Gelasio", serif;
+
+}
+.btn1 {
+  background-color: #a3a098;
+  transition: 0.3s;
+}
+.btn.btn1:hover{
+  background-color: #5b4435;
+
+}
+
